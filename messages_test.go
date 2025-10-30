@@ -3,7 +3,7 @@ package main
 import (
 	"testing"
 
-	"github.com/charmbracelet/mods/internal/proto"
+	"charm.land/fantasy"
 	"github.com/stretchr/testify/require"
 )
 

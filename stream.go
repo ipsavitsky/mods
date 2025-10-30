@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/charmbracelet/mods/internal/proto"
+	"charm.land/fantasy"
 )
 
 func (m *Mods) setupStreamContext(content string, mod Model) error {
